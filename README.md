@@ -64,12 +64,3 @@ and add a `config.local.json` (gitignored) overriding `dataUrl`:
 ```json
 { "dataUrl": "./local-snapshot.csv" }
 ```
-
-## Enabling GitHub Pages
-
-One-time setup on github.com → repository **Settings → Pages**:
-
-- **Source:** "GitHub Actions" (not "Deploy from a branch").
-
-Once that's set, every push to `main` runs `.github/workflows/pages.yml`
-and the site goes live at the URL above within a minute.
