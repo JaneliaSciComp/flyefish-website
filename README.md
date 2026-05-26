@@ -2,7 +2,7 @@
 
 [Zarrcade](https://github.com/JaneliaSciComp/zarrcade)-based web site for the Janelia Fly-eFISH (EASI-FISH NP/SS) OME-Zarr image collection.
 
-Live site: <https://janeliascicomp.github.io/flyefish-website/>
+Live site: <https://flyefish.janelia.org/>
 
 ## What's in here
 
