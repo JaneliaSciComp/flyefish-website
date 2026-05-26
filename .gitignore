@@ -1,0 +1,15 @@
+# Stray data files outside content/ are kept out of the repo; the canonical
+# CSV/TSV manifest lives under content/ and IS committed (and separately
+# mirrored to S3 so the SPA can fetch it).
+*.csv
+*.tsv
+!content/*.csv
+!content/*.tsv
+
+# Local dev override (for testing alternate configs without touching config.json).
+config.local.json
+
+# Editor / OS junk.
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,62 @@
+{
+  "dataUrl": "https://s3.janelia.org/flyefish/EASI-FISH_NP_SS_OMEZarr/zarrcade.csv",
+  "title": "Fly-eFISH",
+  "branding": {
+    "headerBg": "#000",
+    "footerBg": "#000",
+    "headerRightLogo": {
+      "src": "branding/HHMI_Janelia_Logo_Black_Background.png",
+      "href": "https://www.janelia.org",
+      "alt": "HHMI Janelia"
+    },
+    "footer": {
+      "left": {
+        "html": "© 2026 Howard Hughes Medical Institute"
+      },
+      "right": {
+        "html": "<a href=\"https://www.hhmi.org/privacy-policy\">Privacy Policy &amp; Cookie Notice</a>"
+      }
+    }
+  },
+  "data": {
+    "delimiter": ",",
+    "pathColumn": "File Path",
+    "thumbnailColumn": "Thumbnail"
+  },
+  "display": {
+    "titleColumn": "File Name",
+    "hideColumns": [
+      "File Path",
+      "Probes",
+      "File Name",
+      "Projection"
+    ],
+    "pageSize": 50
+  },
+  "filters": [
+    { "column": "Driver line", "label": "Driver line" },
+    { "column": "Probes",      "label": "Probes",     "dataType": "csv" },
+    { "column": "Region",      "label": "Region" },
+    { "column": "Zoom",        "label": "Zoom" }
+  ],
+  "viewers": [
+    {
+      "name": "Neuroglancer",
+      "icon": "neuroglancer.png",
+      "urlTemplate": "https://neuroglancer-demo.appspot.com/#!{\"layers\":[{\"name\":\"{NAME}\",\"source\":\"{URL}\",\"type\":\"auto\"}],\"selectedLayer\":{\"visible\":true,\"layer\":\"{NAME}\"},\"layout\":\"4panel-alt\"}",
+      "enabled": true
+    },
+    {
+      "name": "Avivator",
+      "icon": "vizarr_logo.png",
+      "urlTemplate": "https://janeliascicomp.github.io/viv/?image_url={ENCODED_URL}",
+      "enabled": false
+    },
+    {
+      "name": "BioNGFF Vizarr",
+      "icon": "vizarr_logo.png",
+      "urlTemplate": "https://biongff.github.io/vizarr/?source={ENCODED_URL}",
+      "enabled": true
+    }
+  ]
+}
