@@ -56,7 +56,7 @@
       "name": "BioNGFF Vizarr",
       "icon": "vizarr_logo.png",
       "urlTemplate": "https://biongff.github.io/vizarr/?source={ENCODED_URL}",
-      "enabled": true
+      "enabled": false
     }
   ]
 }
